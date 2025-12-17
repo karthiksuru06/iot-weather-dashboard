@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: iot-dashboard-api
+    runtime: node
+    region: oregon
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: THINGSPEAK_CHANNEL_ID
+        value: 2812295
+      - key: THINGSPEAK_READ_API_KEY
+        value: BHN02K78NJF84JB8
+    healthCheckPath: /api/health

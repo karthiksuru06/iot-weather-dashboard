@@ -1,0 +1,31 @@
+============================================================
+Random Forest Regressor - Model Evaluation Report
+============================================================
+
+Task: Predict Temperature from Humidity, Gas, and Light sensors
+
+Training Metrics:
+  MAE:  0.0972 °C
+  RMSE: 0.1266 °C
+  R²:   0.9987
+
+Test Metrics:
+  MAE:  0.2465 °C
+  RMSE: 0.3576 °C
+  R²:   0.9873
+
+Feature Importance:
+  humidity: 0.6118 (61.2%)
+  gas_value: 0.3261 (32.6%)
+  ldr_value: 0.0621 (6.2%)
+
+============================================================
+
+Why Random Forest Regressor?
+----------------------------------------
+1. Handles non-linear relationships between sensor variables
+2. Robust to noise commonly present in IoT sensor data
+3. Provides interpretable feature importance rankings
+4. Does not require feature scaling or normalization
+5. Resistant to overfitting with proper hyperparameters
+6. Suitable for small to medium-sized sensor datasets
