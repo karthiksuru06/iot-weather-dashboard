@@ -1,37 +1,25 @@
-# Dependencies
+﻿# deps
 node_modules/
-backend/node_modules/
-
-# Build output
+.venv/
+venv/
+env/
+ENV/
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+# build
 dist/
 build/
-
-# Environment files
+.next/
+out/
+# secrets
 .env
-.env.local
-.env.production
-backend/.env
-
-# IDE
+.env.*
+!.env.example
+!.env.sample
+# os/ide
+.DS_Store
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Logs
 *.log
-npm-debug.log*
-
-# Python ML
-ml/__pycache__/
-ml/*.pyc
-ml/venv/
-ml/.venv/
-
-# Misc
-*.bak
-*.tmp
